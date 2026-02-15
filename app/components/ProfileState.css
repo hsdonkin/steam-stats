@@ -1,0 +1,27 @@
+.profile-state {
+  display: inline-block;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  border: 1px solid gray;
+}
+
+.profile-state--offline {
+  background-color: rgb(100, 100, 100);
+}
+
+.profile-state--online {
+  background-color: rgb(81, 239, 133);
+}
+
+.profile-state--busy {
+  background-color: rgb(224, 248, 105);
+}
+
+.profile-state--away {
+  background-color: rgb(245, 115, 115);
+}
+
+.profile-state--looking-to-trade {
+  background-color: rgb(193, 115, 245);
+}

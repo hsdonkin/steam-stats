@@ -1,0 +1,6 @@
+.friend-profile-card {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid gray;
+}
